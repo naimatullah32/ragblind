@@ -1,0 +1,11 @@
+name: Wrong number or bug
+description: The percentage looks wrong, or ragblind crashed
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happened?", description: "Paste the output. Remove private text." }
+    validations: { required: true }
+  - type: input
+    id: setup
+    attributes: { label: "Embedding model, splitter and chunk size" }
